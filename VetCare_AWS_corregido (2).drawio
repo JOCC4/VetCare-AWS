@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="VetCare" id="0">
+    <mxGraphModel dx="1724" dy="906" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MO9iRcURNap6Qcqauemv-1" parent="1" style="text;html=1;fontSize=24;fontStyle=1;align=center;" value="VetCare | Arquitectura AWS de tres capas" vertex="1">
+          <mxGeometry height="40" width="1160" x="270" y="39.99956521739148" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;verticalAlign=top;align=left;spacing=10;fillColor=none;strokeColor=#64748b;dashed=1;fontStyle=1;" value="AWS Cloud · Región us-east-1 (N. Virginia)" vertex="1">
+          <mxGeometry height="690" width="1140" x="280" y="144.99956521739148" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;verticalAlign=top;align=left;spacing=10;fillColor=none;strokeColor=#7c3aed;dashed=1;fontStyle=1;" value="JLCF-vpc · 10.0.0.0/16" vertex="1">
+          <mxGeometry height="600" width="870" x="300" y="204.99956521739148" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;verticalAlign=top;align=left;spacing=10;fillColor=none;strokeColor=#64748b;dashed=1;fontStyle=1;" value="AZ us-east-1a" vertex="1">
+          <mxGeometry height="410" width="400" x="325" y="364.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;verticalAlign=top;align=left;spacing=10;fillColor=none;strokeColor=#64748b;dashed=1;fontStyle=1;" value="AZ us-east-1b" vertex="1">
+          <mxGeometry height="410" width="400" x="745" y="364.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;verticalAlign=top;align=left;spacing=10;fillColor=none;strokeColor=#16a34a;dashed=1;fontStyle=1;" value="Subred pública 10.0.0.0/20" vertex="1">
+          <mxGeometry height="155" width="370" x="340" y="399.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;verticalAlign=top;align=left;spacing=10;fillColor=none;strokeColor=#2563eb;dashed=1;fontStyle=1;" value="Subred privada 10.0.128.0/20" vertex="1">
+          <mxGeometry height="165" width="370" x="340" y="589.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;verticalAlign=top;align=left;spacing=10;fillColor=none;strokeColor=#16a34a;dashed=1;fontStyle=1;" value="Subred pública 10.0.16.0/20" vertex="1">
+          <mxGeometry height="155" width="370" x="760" y="399.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;verticalAlign=top;align=left;spacing=10;fillColor=none;strokeColor=#2563eb;dashed=1;fontStyle=1;" value="Subred privada 10.0.144.0/20" vertex="1">
+          <mxGeometry height="165" width="370" x="760" y="589.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#e2e8f0;strokeColor=#64748b;fontColor=#172b4d;" value="Usuarios / navegador" vertex="1">
+          <mxGeometry height="40" width="230" x="715" y="94.99956521739148" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ede9fe;strokeColor=#64748b;fontColor=#172b4d;" value="Internet Gateway" vertex="1">
+          <mxGeometry height="35" width="180" x="645" y="164.99956521739148" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ede9fe;strokeColor=#64748b;fontColor=#172b4d;" value="JLCF-ALB · HTTP 80&#xa;SG-ALB → JLCF-TG" vertex="1">
+          <mxGeometry height="60" width="260" x="605" y="244.99956521739148" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffedd5;strokeColor=#64748b;fontColor=#172b4d;" value="JLCF-ASG · CPU 70%&#xa;Mín. 2 / deseadas 2 / máx. 4&#xa;Launch Template JLCF-LT&#xa;Administra ambas EC2" vertex="1">
+          <mxGeometry height="88" width="245" x="900" y="234.99956521739148" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffedd5;strokeColor=#64748b;fontColor=#172b4d;" value="Amazon EC2 · t3.micro&#xa;Apache / PHP · VetCare&#xa;JLCF-SG-EC2" vertex="1">
+          <mxGeometry height="75" width="220" x="415" y="449.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffedd5;strokeColor=#64748b;fontColor=#172b4d;" value="Amazon EC2 · t3.micro&#xa;Apache / PHP · VetCare&#xa;JLCF-SG-EC2" vertex="1">
+          <mxGeometry height="75" width="220" x="835" y="449.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#dbeafe;strokeColor=#64748b;fontColor=#172b4d;" value="Amazon RDS MySQL · db.t4g.micro&#xa;Instancia primaria&#xa;JLCF-SG-RDS" vertex="1">
+          <mxGeometry height="80" width="220" x="415" y="639.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#dbeafe;strokeColor=#64748b;fontColor=#172b4d;" value="Amazon RDS MySQL · db.t4g.micro&#xa;Standby Multi-AZ&#xa;JLCF-SG-RDS" vertex="1">
+          <mxGeometry height="80" width="220" x="835" y="639.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#dcfce7;strokeColor=#64748b;fontColor=#172b4d;" value="Amazon S3&#xa;jlcf-vetcare-storage-2026&#xa;Imágenes y PDF · privado&#xa;Ciclo de vida" vertex="1">
+          <mxGeometry height="125" width="210" x="1190" y="439.9995652173915" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-19" edge="1" parent="1" source="MO9iRcURNap6Qcqauemv-10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#475569;strokeWidth=2;fontSize=11;" target="MO9iRcURNap6Qcqauemv-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-20" edge="1" parent="1" source="MO9iRcURNap6Qcqauemv-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#475569;strokeWidth=2;fontSize=11;" target="MO9iRcURNap6Qcqauemv-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-21" edge="1" parent="1" source="MO9iRcURNap6Qcqauemv-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#475569;strokeWidth=2;fontSize=11;exitX=0.25;exitY=1;entryX=0.5;entryY=0;" target="MO9iRcURNap6Qcqauemv-14" value="HTTP 80">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670" y="339.9995652173915" />
+              <mxPoint x="525" y="339.9995652173915" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-22" edge="1" parent="1" source="MO9iRcURNap6Qcqauemv-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#475569;strokeWidth=2;fontSize=11;exitX=0.75;exitY=1;entryX=0.5;entryY=0;" target="MO9iRcURNap6Qcqauemv-15" value="HTTP 80">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="339.9995652173915" />
+              <mxPoint x="945" y="339.9995652173915" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-23" edge="1" parent="1" source="MO9iRcURNap6Qcqauemv-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#475569;strokeWidth=2;fontSize=11;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="MO9iRcURNap6Qcqauemv-16" value="MySQL 3306">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-24" edge="1" parent="1" source="MO9iRcURNap6Qcqauemv-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#475569;strokeWidth=2;fontSize=11;exitX=0.5;exitY=1;entryX=0.84;entryY=0;" target="MO9iRcURNap6Qcqauemv-16" value="MySQL 3306">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="945" y="574.9995652173915" />
+              <mxPoint x="600" y="574.9995652173915" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MO9iRcURNap6Qcqauemv-25" edge="1" parent="1" source="MO9iRcURNap6Qcqauemv-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#475569;strokeWidth=2;fontSize=11;dashed=1;" target="MO9iRcURNap6Qcqauemv-17" value="Replicación síncrona">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
